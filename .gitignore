@@ -1,0 +1,116 @@
+# ==========================================
+# 1. C / C++ 컴파일 및 빌드 산출물
+# ==========================================
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+*.gch
+*.pch
+*.d
+*.dep
+
+# 라이브러리 및 실행 파일
+*.a
+*.la
+*.lai
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# 빌드 디렉터리 (CMake, Meson, Make 등)
+build/
+bin/
+obj/
+out/
+dist/
+Debug/
+Release/
+cmake-build-*/
+
+# ==========================================
+# 2. 빌드 시스템 임시 파일 (CMake / Autotools)
+# ==========================================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# ==========================================
+# 3. GUI 프레임워크 관련 (GTK / Glade / Cambalache / Qt)
+# ==========================================
+# Glade / Cambalache 백업 파일
+*.glade~
+*.ui~
+*.cmb~
+
+# GTK 리소스 컴파일 결과물 (glib-compile-resources)
+*resources.c
+*resources.h
+
+# Qt 사용 시 (qmake / MOC / UIC)
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.pro.user
+*.qbs.user
+.qmake.stash
+
+# ==========================================
+# 4. 디버깅 및 프로파일링
+# ==========================================
+core
+core.*
+vgcore.*
+*.stackdump
+gmon.out
+*.gcda
+*.gcno
+*.gcov
+
+# ==========================================
+# 5. 에디터 / IDE 설정 (VS Code, Vim, JetBrains 등)
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+.clangd/
+.cache/
+
+# ==========================================
+# 6. OS 생성 파일 (Linux / macOS 교차 작업 대비)
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Trash-*
+.directory
+Thumbs.db
+
+# ==========================================
+# 7. 메신저 프로젝트 실행/테스트 임시 데이터
+# ==========================================
+# 로컬 테스트용 SQLite DB, 로그, 소켓, 환경설정 파일
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pid
+*.sock
+.env
+config.local.h
