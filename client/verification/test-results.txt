@@ -1,0 +1,18 @@
+./tests/test_chat
+TAP version 14
+1..2
+# Start of chat tests
+ok 1 /chat/framer
+ok 2 /chat/input
+# End of chat tests
+./tests/test_chat --integration
+TAP version 14
+1..1
+# Start of chat tests
+# A and B: TCP connection, registration acknowledgement, lobby
+# Duplicate nickname: registration rejected, no room or chat permissions
+# Two-way Korean chat, exactly one local echo, C isolated in another room
+# Room list, user list, rejected same-room move, and acknowledged return to lobby
+# Graceful disconnect, immediate cancellation, and re-registration on reconnect
+ok 1 /chat/team-server
+# End of chat tests
